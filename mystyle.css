@@ -1,0 +1,458 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    padding: 15px 40px;
+}
+
+/* LOGO */
+.logo img {
+    width: 130px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+/* NAV LINKS */
+.nav-link {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+/* ANCHOR LINE EFFECT */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    background: #00bcd4;
+    left: 0;
+    bottom: 0;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* MAIN GRID */
+.container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* MAIN STORY */
+.main-story {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.main-story img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.main-story h1 {
+    margin: 15px 0;
+}
+
+.main-story .intro {
+    margin-bottom: 10px;
+}
+
+/* READ MORE */
+details summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #0077cc;
+    margin-top: 10px;
+}
+
+/* FEATURED */
+.featured {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.featured img {
+    width: 100%;
+    margin: 10px 0;
+}
+
+/* NEWS */
+.news-tabs {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.news-tabs ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+/* GALLERY PREVIEW */
+.gallery-preview {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.gallery-images {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.gallery-images img {
+    width: 30%;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    background: #000;
+    color: white;
+    margin-top: 20px;
+}
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY (FOOTER FIX INCLUDED) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    padding: 15px 60px;
+}
+
+/* LOGO */
+.logo img {
+    width: 120px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+/* NAV LINKS */
+.navbar a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+/* HOVER ANIMATION */
+.navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    background: #00bcd4;
+    left: 0;
+    bottom: 0;
+    transition: 0.3s;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* TITLE + TEXT */
+.gallery-header {
+    padding: 40px 60px 20px;
+}
+
+.gallery-header h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.gallery-header p {
+    font-size: 16px;
+    max-width: 700px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 20px 60px 50px;
+    flex: 1; /* pushes footer down */
+}
+
+/* IMAGE BOXES */
+.gallery-item {
+    width: 32%;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* IMAGES */
+.gallery-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* TEXT */
+.gallery-item p {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    margin-top: auto;
+}
+.gallery-item h3 {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.gallery-item p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+/* CONTACT HEADER */
+.contact-header {
+    padding: 40px 60px 20px;
+}
+
+.contact-header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.contact-header p {
+    max-width: 700px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* CONTACT LAYOUT */
+.contact-container {
+    display: flex;
+    gap: 40px;
+    padding: 20px 60px 60px;
+}
+
+/* FORM */
+.contact-form {
+    width: 50%;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* TEXT AREA SIZE */
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* BUTTON */
+.contact-form button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #00bcd4;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #0097a7;
+}
+
+/* INFO BOX */
+.contact-info {
+    width: 50%;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact-info h2 {
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    line-height: 1.6;
+    color: #555;
+}
+/* SPORTS TABLE */
+.sports-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/* HEADERS */
+.sports-table th {
+    background: #00bcd4;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+/* CELLS */
+.sports-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ROW HOVER */
+.sports-table tr:hover {
+    background: #f1f1f1;
+}
+.sports-table th,
+.sports-table td {
+    text-align: center;
+}
+/* Highlight top team */
+.sports-table tr:first-child td {
+    font-weight: bold;
+}
+/* GOLD WINNER ROW */
+.sports-table tr:nth-child(2) {
+    background-color: gold;
+    font-weight: bold;
+}
+.sports-table tr:nth-child(2) td {
+    border-bottom: 2px solid #c9a000;
+}
+details {
+    margin-top: 10px;
+    max-width: 800px;
+}
+
+summary {
+    cursor: pointer;
+    color: #0077cc;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+summary:hover {
+    text-decoration: underline;
+}
+
+details p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+.thankyou {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.thankyou h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.thankyou p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #00bcd4;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0097a7;
+}
